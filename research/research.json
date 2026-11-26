@@ -1,0 +1,250 @@
+{
+  "brand": "La Diva Store",
+  "handle": "la_diva_fashion",
+  "instagram": "https://www.instagram.com/la_diva_fashion/",
+  "contactMode": "instagram",
+  "phone": "",
+  "displayPhone": "",
+  "followersDisplay": "38.9K",
+  "followersObserved": 38900,
+  "latestVisiblePost": "2026-11-20",
+  "researchDate": "2026-11-26",
+  "profileObservedDate": "2026-11-22",
+  "profileBio": "Log In\nSign Up\nla_diva_fashion\n38.9K followers\n2,573 following\nLa Diva Store\n\"La diva@\nبيروت تقاطع “برج ابو حيدر- بربور” مقابل فايد للثريات\nDelivery all over Lebanon. 📱71 328 826‬ Turkish Products\nFind map below\n⬇\nwww.google.com/maps/@33.8809756,35.4938313,17z\n",
+  "bioLinks": [
+    "https://www.google.com/maps/@33.8809756,35.4938313,17z"
+  ],
+  "branches": [
+    {
+      "name": "Barbour / Bourj Abi Haidar intersection, opposite Fayed for Chandeliers, Beirut",
+      "mapUrl": "https://www.google.com/maps/@33.8809756,35.4938313,17z"
+    }
+  ],
+  "about": "La Diva Store shares women’s fashion from its Beirut shop at the Barbour and Bourj Abi Haidar intersection, opposite Fayed for Chandeliers. Browse these collection references and contact the team to confirm current options.",
+  "hours": "Confirm current shop hours with the team",
+  "heroImage": "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/07.jpg",
+  "storyImage": "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/09.jpg",
+  "galleryImages": [
+    "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/02.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/04.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/11.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/06.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/07.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/08.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/09.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/10.jpg",
+    "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/12.jpg"
+  ],
+  "products": [
+    {
+      "id": "brown-zip-jacket",
+      "name": "Brown Zip Jacket",
+      "category": "Jackets",
+      "description": "A brown zip-front jacket with a broad collar and gathered hem, styled over a dark top. This reference is for the jacket; other styling items are separate. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/02.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/la_diva_fashion/p/Df_tC4dxOGW/",
+      "sourcePosts": [
+        "https://www.instagram.com/la_diva_fashion/p/Df_tC4dxOGW/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "patterned-dark-sweater",
+      "name": "Patterned Dark Sweater",
+      "category": "Knitwear",
+      "description": "A dark sweater with horizontal pale and red motifs. Two business-published styling images show the patterned reference with different trousers. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/04.jpg",
+        "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/11.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/la_diva_fashion/p/Df9GK59RezU/",
+      "sourcePosts": [
+        "https://www.instagram.com/la_diva_fashion/p/Df9GK59RezU/",
+        "https://www.instagram.com/la_diva_fashion/p/Df4P5WCkZzg/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "denim-edit",
+      "name": "Denim Edit",
+      "category": "Denim",
+      "description": "The shop’s denim display presents several blue jean options. Use the image as a starting point and ask which cut, shade and size is currently available. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/06.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/la_diva_fashion/p/Df6fHmJxcw8/",
+      "sourcePosts": [
+        "https://www.instagram.com/la_diva_fashion/p/Df6fHmJxcw8/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "red-belted-jacket",
+      "name": "Red Belted Jacket",
+      "category": "Jackets",
+      "description": "A red collared jacket with a tie belt and buttoned front, shown in a city styling image. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/07.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/la_diva_fashion/p/Df5FYRLEYfh/",
+      "sourcePosts": [
+        "https://www.instagram.com/la_diva_fashion/p/Df5FYRLEYfh/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "brown-textured-zip-jacket",
+      "name": "Brown Textured Zip Jacket",
+      "category": "Jackets",
+      "description": "A brown textured jacket with a high collar, full zip and relaxed silhouette. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/08.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/la_diva_fashion/p/Df4SyFhEa_B/",
+      "sourcePosts": [
+        "https://www.instagram.com/la_diva_fashion/p/Df4SyFhEa_B/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "landscape-print-zip-jacket",
+      "name": "Landscape Print Zip Jacket",
+      "category": "Jackets",
+      "description": "A light zip-front jacket with blue, yellow and dark landscape-like printed motifs. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/09.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/la_diva_fashion/p/Df4SHjDEV7b/",
+      "sourcePosts": [
+        "https://www.instagram.com/la_diva_fashion/p/Df4SHjDEV7b/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "illustrated-cream-zip-jacket",
+      "name": "Illustrated Cream Zip Jacket",
+      "category": "Jackets",
+      "description": "A cream zip-front jacket with scattered colourful illustrated motifs and a high collar. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/10.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/la_diva_fashion/p/Df4RPGyEfcs/",
+      "sourcePosts": [
+        "https://www.instagram.com/la_diva_fashion/p/Df4RPGyEfcs/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    },
+    {
+      "id": "striped-knit-edit",
+      "name": "Striped Knit Edit",
+      "category": "Knitwear",
+      "description": "A hanging display of short-sleeved striped tops in several colour combinations. Select the pictured colour combination when enquiring; items are confirmed individually. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "images": [
+        "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/12.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/la_diva_fashion/p/DfyywItxcmv/",
+      "sourcePosts": [
+        "https://www.instagram.com/la_diva_fashion/p/DfyywItxcmv/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ]
+    }
+  ],
+  "websiteCheck": {
+    "result": "No matching independent official website found in reviewed sources",
+    "primary": "Saved primary Instagram profile and links exported on 2026-11-22; no independent shop link appears in this saved export.",
+    "boundedSearches": [
+      "\"la_diva_fashion\" website shop",
+      "\"La Diva Store\" \"71328826\" website"
+    ],
+    "recheckedDate": "2026-11-26",
+    "sources": [
+      "https://www.instagram.com/la_diva_fashion/"
+    ],
+    "caveat": "An unlisted website cannot be ruled out. Saved primary profile observations are dated 2026-11-22; search recheck is 2026-11-26."
+  },
+  "contactEvidence": "Official Instagram used for enquiries. Saved primary profile contains a telephone number but does not explicitly verify WhatsApp at that number.",
+  "priceEvidence": "No exact item-linked USD price is visible in the selected exported images or available saved captions. All price fields remain null. Display Ask for price; do not invent prices.",
+  "imageCaution": "Selected business-published still images include Reel covers and styled imagery where identified by source alt text. They are references, not independently verified product photography, materials, stock or brand authenticity. No video frames were extracted. Names describe visible garments rather than owner-assigned product references.",
+  "imageSources": [
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/02.jpg",
+      "post": "https://www.instagram.com/la_diva_fashion/p/Df_tC4dxOGW/",
+      "alt": "Photo by La Diva Store on November 20, 2026. May be an image of leather, flight jacket, drawstring, coat and text.",
+      "sha256": "109398a6754b6d410feee5d7a032a28f03327e4437f43664bdb1cc8cc332add8"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/04.jpg",
+      "post": "https://www.instagram.com/la_diva_fashion/p/Df9GK59RezU/",
+      "alt": "Photo by La Diva Store on November 19, 2026. May be an image of sweater, wool, knit and text.",
+      "sha256": "0e74c60363ee031d35ca29af922e6722d31a51418a66355a7914183a07756161"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/11.jpg",
+      "post": "https://www.instagram.com/la_diva_fashion/p/Df4P5WCkZzg/",
+      "alt": "Photo by La Diva Store on November 18, 2026.",
+      "sha256": "121a25c41ca659119d50d5cfd650af6a4b748df7de87b19196fc69ba10d1815e"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/06.jpg",
+      "post": "https://www.instagram.com/la_diva_fashion/p/Df6fHmJxcw8/",
+      "alt": "Photo by La Diva Store on November 18, 2026. May be an image of text.",
+      "sha256": "403b496d59454b2c8d8be6742989e75355ba8ff8a732e584f351b0c41259f8a4"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/07.jpg",
+      "post": "https://www.instagram.com/la_diva_fashion/p/Df5FYRLEYfh/",
+      "alt": "Photo by La Diva Store on November 18, 2026.",
+      "sha256": "512177ce0219351a9bf6b32dd3648e61049e3c13a8716290217abe6e40281c0b"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/08.jpg",
+      "post": "https://www.instagram.com/la_diva_fashion/p/Df4SyFhEa_B/",
+      "alt": "Photo by La Diva Store on November 18, 2026.",
+      "sha256": "dd03bbe9a38e2bef8f6598c154edb535b3ebad511c824565064abddff096df39"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/09.jpg",
+      "post": "https://www.instagram.com/la_diva_fashion/p/Df4SHjDEV7b/",
+      "alt": "Photo by La Diva Store on November 18, 2026.",
+      "sha256": "a26dfb67c3ceebbbd7c3aa43b8335c00be8dab6857fa492ff73ceaa76537a1c5"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/10.jpg",
+      "post": "https://www.instagram.com/la_diva_fashion/p/Df4RPGyEfcs/",
+      "alt": "Photo by La Diva Store on November 18, 2026.",
+      "sha256": "920fcb0900191f1cf158081867bf5b8ae429d49d55cbde2e3f9ea193255805b3"
+    },
+    {
+      "file": "C:/Projects/prospect-research/nov22-ten-b/la-diva-store/assets/12.jpg",
+      "post": "https://www.instagram.com/la_diva_fashion/p/DfyywItxcmv/",
+      "alt": "Photo by La Diva Store on November 15, 2026. May be an image of stripes, rack and text.",
+      "sha256": "399b850eaf3582b9f4195a97b3ea6f5e64b1d290a96fefd4a7ba9d7bca1fbd13"
+    }
+  ]
+}

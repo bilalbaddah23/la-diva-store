@@ -1,0 +1,167 @@
+{
+  "brand": "La Diva Store",
+  "contactMode": "instagram",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "https://www.instagram.com/la_diva_fashion/",
+  "hours": "Confirm current shop hours with the team",
+  "hero": "/images/photo-16c14fff78fff295.jpg",
+  "story": "/images/photo-c7bef20b47e2e734.jpg",
+  "galleryImages": [
+    "/images/photo-a1a6477dd5c00102.jpg",
+    "/images/photo-636125451a424243.jpg",
+    "/images/photo-4287ce8968a68d3f.jpg",
+    "/images/photo-5ad262f20dc52263.jpg",
+    "/images/photo-16c14fff78fff295.jpg",
+    "/images/photo-63010524ead79a20.jpg",
+    "/images/photo-c7bef20b47e2e734.jpg",
+    "/images/photo-cd40ae821ee93b89.jpg",
+    "/images/photo-4df1177f0aaa1ba2.jpg"
+  ],
+  "products": [
+    {
+      "id": "brown-zip-jacket",
+      "name": "Brown Zip Jacket",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A brown zip-front jacket with a broad collar and gathered hem, styled over a dark top. This reference is for the jacket; other styling items are separate. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-a1a6477dd5c00102.jpg"
+      ],
+      "source": "https://www.instagram.com/la_diva_fashion/p/Df_tC4dxOGW/"
+    },
+    {
+      "id": "patterned-dark-sweater",
+      "name": "Patterned Dark Sweater",
+      "collection": "Knitwear",
+      "audience": "The edit",
+      "family": "",
+      "description": "A dark sweater with horizontal pale and red motifs. Two business-published styling images show the patterned reference with different trousers. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-636125451a424243.jpg",
+        "/images/photo-4287ce8968a68d3f.jpg"
+      ],
+      "source": "https://www.instagram.com/la_diva_fashion/p/Df9GK59RezU/"
+    },
+    {
+      "id": "denim-edit",
+      "name": "Denim Edit",
+      "collection": "Denim",
+      "audience": "The edit",
+      "family": "",
+      "description": "The shop’s denim display presents several blue jean options. Use the image as a starting point and ask which cut, shade and size is currently available. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-5ad262f20dc52263.jpg"
+      ],
+      "source": "https://www.instagram.com/la_diva_fashion/p/Df6fHmJxcw8/"
+    },
+    {
+      "id": "red-belted-jacket",
+      "name": "Red Belted Jacket",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A red collared jacket with a tie belt and buttoned front, shown in a city styling image. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-16c14fff78fff295.jpg"
+      ],
+      "source": "https://www.instagram.com/la_diva_fashion/p/Df5FYRLEYfh/"
+    },
+    {
+      "id": "brown-textured-zip-jacket",
+      "name": "Brown Textured Zip Jacket",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A brown textured jacket with a high collar, full zip and relaxed silhouette. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-63010524ead79a20.jpg"
+      ],
+      "source": "https://www.instagram.com/la_diva_fashion/p/Df4SyFhEa_B/"
+    },
+    {
+      "id": "landscape-print-zip-jacket",
+      "name": "Landscape Print Zip Jacket",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A light zip-front jacket with blue, yellow and dark landscape-like printed motifs. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-c7bef20b47e2e734.jpg"
+      ],
+      "source": "https://www.instagram.com/la_diva_fashion/p/Df4SHjDEV7b/"
+    },
+    {
+      "id": "illustrated-cream-zip-jacket",
+      "name": "Illustrated Cream Zip Jacket",
+      "collection": "Jackets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A cream zip-front jacket with scattered colourful illustrated motifs and a high collar. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-cd40ae821ee93b89.jpg"
+      ],
+      "source": "https://www.instagram.com/la_diva_fashion/p/Df4RPGyEfcs/"
+    },
+    {
+      "id": "striped-knit-edit",
+      "name": "Striped Knit Edit",
+      "collection": "Knitwear",
+      "audience": "The edit",
+      "family": "",
+      "description": "A hanging display of short-sleeved striped tops in several colour combinations. Select the pictured colour combination when enquiring; items are confirmed individually. Price, availability, sizing and the exact photographed reference need confirmation with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-4df1177f0aaa1ba2.jpg"
+      ],
+      "source": "https://www.instagram.com/la_diva_fashion/p/DfyywItxcmv/"
+    }
+  ],
+  "services": [],
+  "branches": [
+    {
+      "name": "Barbour / Bourj Abi Haidar intersection, opposite Fayed for Chandeliers, Beirut",
+      "mapUrl": "https://www.google.com/maps/@33.8809756,35.4938313,17z"
+    }
+  ]
+}
